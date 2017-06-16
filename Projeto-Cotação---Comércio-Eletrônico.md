@@ -113,11 +113,11 @@ Tecnologias
 
 ### Arquitetura
 MVC dividido em 5 camadas e são elas:
-* CCI - Componente de Controle de iteração - Pacote onde contém os controladores.
-* CDP - Componente de domínio do problema - Pacote onde contém as classes do domínio do problema.
-* CGT - Componente de gerência de tarefas - Pacote onde contém a lógica de negócio.
-* CGD - Componente de gerência de dados - Pacote contém a classe persistência e as Daos.
-* CIH - Componente de interação humana - Pacote contém as classes usadas para enviar mensagens as paginas webs.
+* CCI - Componente de Controle de iteração - contém os controladores.
+* CDP - Componente de domínio do problema - contém as classes do domínio do problema.
+* CGT - Componente de gerência de tarefas - contém a lógica de negócio.
+* CGD - Componente de gerência de dados - contém a classe de persistência e as daos.
+* CIH - Componente de interação humana - contém as classes responsáveis por interagir com as paginas webs.
 
 ![](https://2.bp.blogspot.com/-MpnNtzLP8y8/WTrjkSyeoDI/AAAAAAAAAUM/oV8CAZlkA-wtrQwPyQTrqU9PZhBU3v4uQCLcB/s1600/arquitetura%2Bprojeto.png)
 
