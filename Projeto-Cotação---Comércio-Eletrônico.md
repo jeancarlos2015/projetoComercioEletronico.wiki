@@ -132,3 +132,8 @@ MVC dividido em 5 camadas e são elas:
 ### Modelo relacional
 
 ![](https://3.bp.blogspot.com/-m4g-99xoKBY/WUEo4rrol1I/AAAAAAAAAWk/bREaN9bgGu4rNGXJrRoijdiObH8_W90EwCLcBGAs/s1600/modelo_relacional.png)
+
+
+### Telas
+
+![](https://3.bp.blogspot.com/-yoLyK7-rlRU/WUOBRRHss8I/AAAAAAAAAW0/L5coMzeNN6ElXKmyV-cT-7SNQ4mKRTXsQCLcBGAs/s1600/telas.png)
